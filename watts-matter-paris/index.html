@@ -380,6 +380,65 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
   .frag { opacity: 1 !important; transform: none !important; }
   .slide { position: relative; top: auto; left: auto; transform: none; opacity: 1 !important; page-break-after: always; }
 }
+
+/* Paris lightning cut — warm-white editorial canvas, graphite typography,
+   electric teal for the solution, amber for power, coral for waste. */
+:root{--ink:#172a2c;--paper:#fbfcfa;--paper-2:#f0f5f2;--surface-muted:#eaf1ed;--fg-on-light:#172a2c;--fg-muted:#465a5b;--rule:#cddbd6;--accent:#087c72;--accent-soft:#087c72;--clean:#087c72;--hot:#b3402f;--cream:#e9f4ed}
+html,body,#deck{background:#e5ece8;color:var(--fg-on-light)}
+.on-light{background:#fbfcfa;color:var(--fg-on-light);background-image:radial-gradient(ellipse at 100% 0%,#e0f1e9 0%,transparent 48%)}
+.slide{isolation:isolate}
+.slide h2{letter-spacing:-.035em;font-weight:500}
+.ref{border-color:var(--rule);letter-spacing:.13em}
+.ref .ref-n{color:#087c72}
+.slide--title{background:linear-gradient(115deg,#fbfcfa 0%,#fbfcfa 53%,#e1f3eb 100%);padding:112px}
+.slide--title::before{background:none;z-index:-1}
+.slide--title::after{content:"";position:absolute;z-index:-1;right:110px;top:125px;width:620px;height:620px;border-radius:50%;background:repeating-radial-gradient(circle at center,transparent 0 46px,#087c7222 47px 49px,transparent 50px 75px);border:2px solid #087c7233;box-shadow:0 0 0 36px #087c720b,0 0 0 72px #087c7208}
+.slide--title h1{font-size:190px;line-height:.96;font-weight:500;max-width:11ch}
+.slide--title .eyebrow,.slide--title .prompt b{color:#087c72}
+.slide--title .prompt,.slide--title .sub,.slide--title .meta{color:var(--fg-muted)}
+.slide--title .meta{border-color:var(--rule)}
+.slide--title .meta .who{color:var(--fg-on-light)}
+.slide--claim{background:linear-gradient(115deg,#fbfcfa 20%,#e0f1e9);padding:130px}
+.slide--claim p:not(.kicker){font-size:99px;line-height:1.13;max-width:29ch}
+.slide--claim p b{color:#087c72}
+.ba-col,.duo .card,.flow .step,.chain .cell,.metricstrip{border:1px solid #cddbd6;border-radius:22px;box-shadow:0 10px 24px #172a2c08}
+.ba-col.old,.duo .card,.chain .cell{background:#fff}
+.ba-col.new,.duo .card.dark,.chain .cell.win,.metricstrip,.calcbar{background:#e0f1e9;color:#172a2c;border-color:#96c9b8}
+.ba-col.new .lbl,.duo .card.dark .lbl,.duo .card.dark .eg,.chain .cell.win .cl,.chain .cell.win .cv,.metricstrip .l,.calcbar code{color:#087c72}
+.ba-col.new li,.duo .card.dark li,.chain .cell.win .cs,.calcbar span{color:#344e4c}
+.calcbar{border-radius:18px;border:1px solid #96c9b8;grid-template-columns:1fr;gap:8px}
+.calcbar code{font-size:30px}
+.flow .step{background:#fff;border-top:6px solid #087c72}
+.flow .step:not(:last-child)::after{right:-25px}
+.pillrow{display:flex;gap:24px;margin-top:45px}
+.pillrow span{border:1px solid #96c9b8;background:#e0f1e9;color:#075e56;font-size:26px;font-weight:600;letter-spacing:.08em;padding:18px 30px;border-radius:100px}
+.slide--split .chart,.slide--curve .chart{background:#fff;border:1px solid #cddbd6;border-radius:24px;padding:24px}
+.slide--curve .chart{padding:10px 24px}
+.slide--curve .chart svg{max-height:490px}
+.slide--curve .kq{margin-top:22px}
+.chain{grid-template-columns:minmax(0,1fr) 145px minmax(0,1fr) 145px minmax(0,1fr)}
+.chain .cell{padding:35px 22px}
+.chain .cv{font-size:96px;color:#087c72}
+.chain .arw{color:#087c72}
+.slide--levers .bignum{color:#087c72}
+.lever{background:#fff;border-radius:0 16px 16px 0;padding:16px 22px}
+.slide--levers .levers{gap:20px 34px;margin-top:28px}
+.tl::before{background:#96c9b8}
+.tl li::before{box-shadow:0 0 0 9px #e0f1e9}
+.slide--cta{background:linear-gradient(115deg,#fbfcfa,#e0f1e9)}
+.slide--cta::before{background:none}
+.slide--cta h2{font-size:85px;max-width:25ch}
+.slide--cta .ask,.me-col .role{color:#465a5b}
+.slide--cta h2 em,.slide--cta ul span,.slide--cta .thanks{color:#087c72}
+.slide--cta ul a{border-color:#96c9b8}
+.me-col .portrait{border:8px solid #fff;box-shadow:0 0 0 2px #087c72}
+#progress{height:5px;background:#087c72}
+#notes{background:#f0f5f2;border-color:#087c72;color:#172a2c}
+#notes b,#notes .say{color:#172a2c}
+#notes h4,#notes code{color:#087c72}
+#notes h4 .clock{color:#465a5b}
+@media print{.slide{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
 </style>
 </head>
 <body>
@@ -388,8 +447,8 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
 
 <main id="deck">
 
-<!-- 1 ..................................................................... -->
-<section class="slide on-dark slide--title">
+<!-- 1 -->
+<section class="slide on-light slide--title">
   <p class="eyebrow">Cloud Native AI Summit · Paris 2026</p>
   <h1>Watts Matter</h1>
   <p class="prompt">$ kubectl get watts <b>--all-namespaces</b></p>
@@ -400,80 +459,19 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
     <span class="spacer"></span>
     <span>Paris · December 2026 · github.com/ams0/talks</span>
   </footer>
-  <div class="s-notes">
-    <p><b>Open with energy. Do not read the title out loud.</b> The prompt line does the joke for you — let the room read it.</p>
-    <p>Straight into the ladder. The first substantive thing out of your mouth should be a unit, not a thank-you.</p>
-  </div>
+  <div class="s-notes"><p>0:20 · Open with the constraint: a watt is a joule per second. Energy is the bill; power is the limit. The question is how much useful AI we can serve from a fixed power feed.</p></div>
 </section>
 
-<!-- 2 ..................................................................... -->
-<section class="slide on-light slide--bars">
-  <div class="ref"><span class="ref-n">§ 00</span><span>Definitions</span></div>
-  <h2>What is a watt?</h2>
-  <p class="lede"><b>1 W = 1 joule / second.</b> A rate, not an amount. Energy is what you pay for. Power is what the breaker, the feed and the thermals cap <em>right now</em>.</p>
-  <div class="bars">
-    <div class="bar frag"><span class="v">1<span class="u">W</span></span><div><span class="lab">LED bulb</span><div class="track"><div class="fill" style="width:2%"></div></div></div></div>
-    <div class="bar frag"><span class="v">20<span class="u">W</span></span><div><span class="lab">Human brain <em>— the reference implementation</em></span><div class="track"><div class="fill" style="width:14%"></div></div></div></div>
-    <div class="bar frag"><span class="v">1<span class="u">kW</span></span><div><span class="lab">NVIDIA B200</span><div class="track"><div class="fill" style="width:33%"></div></div></div></div>
-    <div class="bar frag"><span class="v">14<span class="u">kW</span></span><div><span class="lab">8-GPU B200 server</span><div class="track"><div class="fill" style="width:46%"></div></div></div></div>
-    <div class="bar frag"><span class="v">132<span class="u">kW</span></span><div><span class="lab">One GB200 NVL72 rack</span><div class="track"><div class="fill" style="width:57%"></div></div></div></div>
-    <div class="bar frag"><span class="v">1<span class="u">GW</span></span><div><span class="lab">AI campus</span><div class="track"><div class="fill hot" style="width:100%"></div></div></div></div>
-  </div>
-  <p class="kq"><b>Nine orders of magnitude</b> from a light bulb to an AI campus — and the feed into your building is fixed.</p>
-  <p class="foot">Log scale. Bar length is log₁₀ of the rate, normalised to 1 GW.</p>
-  <div class="s-notes">
-    <p><b>~50 seconds.</b> Ground the room in the unit before anything else. A watt is a <b>rate</b> — joules per second. Energy (joules, kWh) is the bill; power (watts) is the constraint: breaker, feed and thermal limit cap the rate right now.</p>
-    <p>Walk the ladder fast, one click per rung: bulb 1 W, your brain 20 W — the best-known intelligence runs on twenty watts, flag it and move on — a B200 at a kilowatt, an 8-GPU server at 14, one NVL72 rack at 132 kW, gigawatt campuses.</p>
-    <p>The rack is the rung that moved. A year ago the room thought in 40 kW racks; a Blackwell rack is three times that, liquid-cooled, and Rubin is announced higher still. Do not quote a Rubin number — vendors disagree.</p>
-    <p class="say">"Nine orders of magnitude. And the one number you cannot change this quarter is the feed into your building."</p>
-  </div>
-</section>
-
-<!-- 4 ..................................................................... -->
-<section class="slide on-light slide--ba">
-  <div class="ref"><span class="ref-n">§ 00</span><span>Definitions</span></div>
-  <h2>What is a token?</h2>
-  <p class="lede">The unit of machine thought-flow: about three-quarters of a word — and every one of them is a full forward pass through the model.</p>
-  <div class="ba-grid">
-    <div class="ba-col old">
-      <span class="lbl">Parameters — stored structure</span>
-      <ul>
-        <li>The refinery equipment</li>
-        <li>Bought once, at training time (capex)</li>
-        <li>Sit in HBM: potential energy</li>
-      </ul>
-    </div>
-    <div class="ba-col new">
-      <span class="lbl">Tokens — flow</span>
-      <ul>
-        <li>The product coming off the line</li>
-        <li>Paid per unit, at inference time (opex)</li>
-        <li>Each one spends joules: kinetic energy</li>
-      </ul>
-    </div>
-  </div>
-  <p class="kq"><b>Nobody buys tokens — they buy outcomes.</b> Reasoning models burn 10–100× more tokens per answer, so tokens/watt is the proxy we can meter and <b>joules per answer</b> is the objective.</p>
-  <div class="s-notes">
-    <p><b>~55 seconds.</b> A token is roughly three-quarters of an English word, and generating each one is a full forward pass.</p>
-    <p>Parameters are stored structure — bought once at training, sitting in HBM, potential energy. Tokens are flow — paid per unit at inference, joules each. <b>This is also why MoE and quantization work:</b> fewer active parameters moved per token.</p>
-    <p>Then the caveat, and do not skip it: nobody buys tokens, they buy outcomes. Reasoning models burn 10–100× more tokens per answer. Tokens per watt is the proxy we can meter; joules per answer is the thing we actually want.</p>
-  </div>
-</section>
-
-<!-- 5 ..................................................................... -->
-<section class="slide on-dark slide--claim">
+<!-- 2 -->
+<section class="slide on-light slide--claim">
   <div class="ref"><span class="ref-n">§ 00</span><span>Fix the sentence</span></div>
   <p class="kicker">Fix the sentence — "Tokens are the new oil."</p>
   <p>Tokens are the gasoline.<br>Watts are the <b>crude</b>.<br>Your scheduler is the refinery.</p>
   <cite>Huang, GTC 2026 — AI factories: raw material in is data and electricity, product out is tokens. Oil is an input, scarce and extracted. Tokens are an output, manufactured.</cite>
-  <div class="s-notes">
-    <p>Tokens <b>are</b> the commodity — 140 trillion a day in China alone. But the analogy is backwards: oil is an <b>input</b>, scarce and extracted. Tokens are an <b>output</b>, manufactured. Huang's own framing agrees — raw material in is data and electricity.</p>
-    <p class="say">"Tokens are the gasoline. Watts are the crude. And your scheduler is the refinery — which is the part nobody is tuning."</p>
-    <p><b>Interaction beat, do it here:</b> show of hands — who runs GPUs? Keep the hands up: who knows what their busiest pod draws in watts? The second question kills almost every hand in the room. That silence is the talk.</p>
-  </div>
+  <div class="s-notes"><p>0:40 · Tokens are the product; electricity is the input. The scheduler is the refinery. Quick show of hands: who runs GPUs? Who knows what their busiest pod draws right now? Joules per useful answer is the objective; tokens per joule is a proxy.</p></div>
 </section>
 
-<!-- 6 ..................................................................... -->
+<!-- 3 -->
 <section class="slide on-light slide--split">
   <div class="ref"><span class="ref-n">§ 00</span><span>The economics</span></div>
   <div>
@@ -482,7 +480,7 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
     <div class="stats">
       <div class="stat">
         <span class="n">÷2</span>
-        <p><b>Token prices</b>Roughly every quarter, at constant capability. GPU capex is already sunk — the one marginal cost you still control is energy.</p>
+        <p><b>Token prices</b>Roughly every quarter, at constant capability. Energy efficiency is one lever you can control.</p>
       </div>
       <div class="stat">
         <span class="n sm">12–18<span style="font-size:0.42em"> mo</span></span>
@@ -491,11 +489,11 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
     </div>
     <div class="metricstrip">
       <span class="l">The metric</span>
-      <div class="m">tokens / $ / watt</div>
+      <div class="m">useful work / joule</div>
     </div>
   </div>
   <div class="chart">
-    <svg viewBox="0 0 900 620" role="img" aria-label="Two diverging curves: revenue per token falling steeply over time while data center power demand rises, with the gap between them labelled as the margin.">
+    <svg viewBox="0 0 900 620" role="img" aria-label="Two diverging curves: revenue per token falling steeply over time while data center power demand rises, illustrating commercial pressure.">
       <g stroke="#dcdad2" stroke-width="1">
         <line x1="90" y1="80"  x2="860" y2="80"/>
         <line x1="90" y1="190" x2="860" y2="190"/>
@@ -518,22 +516,17 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
         <text x="90"  y="536">2024</text>
         <text x="475" y="536" text-anchor="middle">2027</text>
         <text x="860" y="536" text-anchor="end">2030</text>
-        <text x="475" y="580" text-anchor="middle" font-size="22" fill="#131a1d" letter-spacing="1.4">THE GAP IS YOUR MARGIN — AND IT IS CLOSING</text>
+        <text x="475" y="580" text-anchor="middle" font-size="22" fill="#131a1d" letter-spacing="1.4">ILLUSTRATIVE TRENDS — NOT A MARGIN MODEL</text>
       </g>
-      <line x1="590" y1="288" x2="590" y2="424" stroke="#94570a" stroke-width="3" stroke-dasharray="8 7"/>
-      <text x="606" y="364" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="21" font-weight="600" fill="#94570a">the squeeze</text>
+      <line x1="590" y1="288" x2="590" y2="424" stroke="#a65d0a" stroke-width="3" stroke-dasharray="8 7"/>
+      <text x="606" y="364" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="21" font-weight="600" fill="#a65d0a">pressure</text>
     </svg>
     <p class="foot">Shapes, not forecasts. Epoch AI, Sep 2026: −47% per quarter at fixed performance. IEA, Apr 2026: data-center electricity grew 17% in 2025 and doubles by 2030.</p>
   </div>
-  <div class="s-notes">
-    <p><b>Commercial framing, not sustainability.</b> This is the slide that makes a CFO care, and it is the reason the rest of the talk gets funded.</p>
-    <p>Token revenue halves roughly every quarter — Epoch measured minus forty-seven percent per quarter at fixed capability — a curve you do not control. GPU capex is sunk. The one marginal cost you still control is energy. And on the other side there is a hard ceiling: the power feed, twelve to eighteen months to upgrade, assuming the utility says yes. Closer to home: in April a Dutch court ruled the Haarlemmermeer grid full and a data-center connection waits; Dutch queues run up to a decade. RTE has more data-center capacity requested than France has ever connected.</p>
-    <p class="say">"Between a price that halves and a feed that doesn't grow sits exactly one lever: how efficiently you turn watts into tokens."</p>
-    <p>Be scrupulous: the curves are <b>shapes</b>, not forecasts. The hard numbers are Epoch's and the IEA's, both on the sources slide.</p>
-  </div>
+  <div class="s-notes"><p>0:55 · At fixed capability, token prices fall; the physical power feed is much slower to change. These curves are illustrative trends, not a financial model. Efficient inference turns a hard power cap into more capacity.</p></div>
 </section>
 
-<!-- 7 ..................................................................... -->
+<!-- 4 -->
 <section class="slide on-light slide--ba">
   <div class="ref"><span class="ref-n">§ 00</span><span>The gap</span></div>
   <h2>The scheduler is blind to all of it</h2>
@@ -556,55 +549,11 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
       </ul>
     </div>
   </div>
-  <p class="kq"><b>100 W</b> is what an idle H100 draws. <b>60%</b> of peak power is what a GPU pulls at 30% busy. Low utilization is the most expensive way to run hardware.</p>
-  <div class="s-notes">
-    <p><b>The blindness is structural, in three ways. Name all three.</b></p>
-    <p><b>(1) Shared physical cap.</b> CPU and memory are per-node and additive. Watts are shared across a rack behind one breaker — overcommit it and it <b>opens</b>, and every node behind it goes down at once. The scheduler has no concept for this.</p>
-    <p><b>(2) Time.</b> Spot prices swing three to ten times daily. France goes negative at lunchtime on sunny weekends. A scheduler decision is time-invariant; the cost of it is not.</p>
-    <p><b>(3) Non-linear idle floor.</b> An idle H100 still burns ~100 W, and at 30% utilization you are paying ~60% of peak power. So two GPUs at 40% draw more total power than one at 80% doing the same work. Packing is not a rounding error.</p>
-  </div>
+  <div class="pillrow"><span>01 · MEASURE</span><span>02 · SHIFT</span><span>03 · PACK</span></div>
+  <div class="s-notes"><p>0:45 · Kubernetes normally schedules CPU, memory and devices, not physical rack power, heat or tariff signals. Power caps are shared, time-dependent costs move, and idle GPUs still draw power. The framework is measure, shift, pack.</p></div>
 </section>
 
-<!-- 8 ..................................................................... -->
-<section class="slide on-light slide--layers">
-  <div class="ref"><span class="ref-n">§ 00</span><span>The gap</span></div>
-  <h2>The metric your facility can't give you</h2>
-  <div class="lstack">
-    <div class="lrow">
-      <span class="ll">Facility layer</span>
-      <span class="lm">1.57<em>PUE</em></span>
-      <p>How efficiently power reaches the servers. Says nothing whatsoever about what the compute does with it. PUE stops at the server intake.</p>
-    </div>
-    <div class="lrow compute">
-      <span class="ll">Compute layer</span>
-      <span class="lm">tokens / watt<em>the missing metric</em></span>
-      <ul class="checks">
-        <li>GPU telemetry</li>
-        <li>workload-scheduler visibility</li>
-        <li>per-workload power attribution</li>
-      </ul>
-    </div>
-  </div>
-  <p class="kq">That's not a facilities problem. <b>That's a Kubernetes problem</b> — and it is solvable with three open-source projects.</p>
-  <div class="s-notes">
-    <p>PUE is a good metric that answers a different question. It stops at the server intake: how much of the power drawn from the grid reaches the machines. A perfect 1.0 tells you nothing about whether the GPUs behind it are idle.</p>
-    <p>Tokens per watt measures the compute layer, and it needs exactly three things: GPU telemetry, scheduler visibility, and per-workload power attribution. Read that list back and land the line — <b>that list is a Kubernetes problem</b>, which is why this is a cloud native talk and not a facilities talk.</p>
-    <p>Say explicitly that PUE and tokens/watt are <b>complements</b>. Someone in this room owns a PUE number and you are not attacking it.</p>
-  </div>
-</section>
-
-<!-- 9 ..................................................................... -->
-<section class="slide on-dark slide--section">
-  <span class="num">01</span>
-  <h2>Measure</h2>
-  <p class="lede">You cannot schedule what you cannot see. Watts per pod, exported like any other metric.</p>
-  <div class="s-notes">
-    <p>Three moves in this talk: <b>measure, shift, pack</b>. Say all three now so the room has the map, then take them in order.</p>
-    <p>First, measure. And be blunt that this move alone — changing nothing else — is where most teams find their first double-digit win.</p>
-  </div>
-</section>
-
-<!-- 10 .................................................................... -->
+<!-- 5 -->
 <section class="slide on-light slide--flow">
   <div class="ref"><span class="ref-n">§ 01</span><span>Measure</span></div>
   <h2>Measure: Kepler</h2>
@@ -616,81 +565,17 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
     <div class="step"><span class="sn">04</span><h3>Prometheus</h3><p class="sc">metrics + Grafana</p></div>
   </div>
   <div class="calcbar">
-    <code>rate(kepler_pod_gpu_joules_total[5m]) × tariff</code>
-    <span>= showback in your own currency, per team, with no new billing system.</span>
+    <code>increase(kepler_pod_gpu_joules_total[1h]) / 3.6e6</code>
+    <span>= kWh in the last hour; multiply by €/kWh for energy cost.</span>
   </div>
   <p class="kq"><b>Caveat, say it now:</b> GPU power is still behind <code>--experimental.gpu.enabled</code>, and cloud VMs usually lack RAPL. Full fidelity is on bare metal.</p>
-  <div class="s-notes">
-    <p>Kepler reads hardware power meters — RAPL for CPU and DRAM, HWMON where RAPL is missing, DCGM for GPUs including per-MIG-slice since v0.12 — attributes power to processes, rolls those up to pods, and exports Prometheus metrics. Deployment is a DaemonSet and a Helm chart. That is the whole install story.</p>
-    <p><b>Say the caveat here, not in the Q&amp;A.</b> Cloud VMs generally do not expose RAPL, so you fall back to estimation. Bare metal gives full fidelity. And GPU attribution is still an experimental flag in v0.13 — say so; it sets up the ask on the Contribute slide.</p>
-    <p><b>If anyone tried Kepler and bounced off:</b> the old one needed eBPF plus CAP_BPF and CAP_SYS_ADMIN, a hard no in multi-tenant clusters, and its ML estimates drifted. The rewrite reads <code>/proc</code> and <code>/sys</code>, attributes <i>measured</i> power, and as of v0.13 the DaemonSet is unprivileged by default.</p>
-    <p class="say">"They ripped out the fashionable technology because the boring one was more correct."</p>
-    <p>The multiplication line is the one people write down: joules rate times tariff equals showback per team, in euros.</p>
-  </div>
+  <div class="s-notes"><p>0:55 · Kepler takes hardware meter readings, attributes energy to workloads and exports Prometheus metrics. GPU support is experimental in the deck's referenced release; cloud VM measurements may be estimates. Integrate energy in kWh and multiply by the applicable tariff for cost.</p></div>
 </section>
 
-<!-- 11 .................................................................... -->
+<!-- 6 -->
 <section class="slide on-light slide--curve">
   <div class="ref"><span class="ref-n">§ 01</span><span>Measure</span></div>
-  <h2>What visibility looks like</h2>
-  <p class="promql">sum by (pod_namespace) (rate({__name__=~"kepler_pod_(cpu|gpu)_joules_total"}[5m]))</p>
-  <div class="chart">
-    <svg viewBox="0 0 1600 560" role="img" aria-label="Stacked area chart of cluster power draw by namespace over 24 hours, roughly flat at seven kilowatts, with notebooks holding a constant band day and night.">
-      <g stroke="#dcdad2" stroke-width="1">
-        <line x1="120" y1="470" x2="1540" y2="470"/>
-        <line x1="120" y1="367" x2="1540" y2="367"/>
-        <line x1="120" y1="265" x2="1540" y2="265"/>
-        <line x1="120" y1="162" x2="1540" y2="162"/>
-        <line x1="120" y1="60"  x2="1540" y2="60"/>
-      </g>
-
-      <polygon fill="#6b7a7d" points="120,439 297,439 475,439 652,439 830,439 1007,439 1185,439 1362,439 1540,439 1540,470 120,470"/>
-      <polygon fill="#b3402f" points="120,393 297,393 475,393 652,393 830,393 1007,393 1185,393 1362,393 1540,393 1540,439 120,439"/>
-      <polygon fill="#cbbd94" points="120,383 297,383 475,378 652,332 830,316 1007,321 1185,347 1362,373 1540,383 1540,393 120,393"/>
-      <polygon fill="#94570a" points="120,332 297,337 475,316 652,168 830,101 1007,116 1185,173 1362,260 1540,321 1540,383 1362,373 1185,347 1007,321 830,316 652,332 475,378 297,383 120,383"/>
-      <polygon fill="#2f8f6f" points="120,116 297,111 475,122 652,116 830,80 1007,91 1185,132 1362,127 1540,116 1540,321 1362,260 1185,173 1007,116 830,101 652,168 475,316 297,337 120,332"/>
-
-      <line x1="120" y1="470" x2="1540" y2="470" stroke="#131a1d" stroke-width="2"/>
-      <line x1="120" y1="40"  x2="120"  y2="470" stroke="#131a1d" stroke-width="2"/>
-
-      <g font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="21" fill="#5f6b6e" text-anchor="end">
-        <text x="104" y="477">0</text>
-        <text x="104" y="374">2 kW</text>
-        <text x="104" y="272">4 kW</text>
-        <text x="104" y="169">6 kW</text>
-        <text x="104" y="67">8 kW</text>
-      </g>
-      <g font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="21" fill="#5f6b6e" text-anchor="middle">
-        <text x="120"  y="504">00:00</text>
-        <text x="475"  y="504">06:00</text>
-        <text x="830"  y="504">12:00</text>
-        <text x="1185" y="504">18:00</text>
-        <text x="1540" y="504">24:00</text>
-      </g>
-      <line x1="120" y1="393" x2="1540" y2="393" stroke="#fcfbf8" stroke-width="2" stroke-dasharray="6 6"/>
-      <text x="1524" y="425" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="23" font-weight="600" fill="#fcfbf8" text-anchor="end">notebooks — 900 W, all night, every night</text>
-    </svg>
-  </div>
-  <div class="legend">
-    <span><i style="background:#2f8f6f"></i>ml-train</span>
-    <span><i style="background:#94570a"></i>inference</span>
-    <span><i style="background:#cbbd94"></i>ci</span>
-    <span><i style="background:#b3402f"></i>notebooks</span>
-    <span><i style="background:#6b7a7d"></i>platform</span>
-  </div>
-  <p class="foot">Illustrative shape — replace with a live capture from your own cluster before you present this.</p>
-  <div class="s-notes">
-    <p><b>Point at the panel, do not narrate the query.</b> Watts per namespace, live. Multiply by tariff and it is showback per team.</p>
-    <p>Then point at the red band specifically: notebooks, flat, nine hundred watts, right through the night. Nobody is looking at them. <b>The team whose forgotten notebooks cost thousands a month finds the scale-to-zero button within a week of seeing this panel.</b></p>
-    <p class="say">"This dashboard changes organizations faster than any policy document. You don't have to mandate anything — you just have to show people their own number."</p>
-    <p><b>Replace this with a real screenshot from your cluster before the talk.</b> A live capture is worth ten times the illustrative version, and the room can tell the difference.</p>
-  </div>
-</section>
-
-<!-- 12 .................................................................... -->
-<section class="slide on-light slide--curve">
-  <div class="ref"><span class="ref-n">§ 01</span><span>Measure</span></div>
-  <h2>My favourite screenshot</h2>
+  <h2>Allocated. Idle. Burning watts.</h2>
   <p class="lede">GPU 3 · <b>DCGM_FI_DEV_POWER_USAGE</b> vs <b>DCGM_FI_DEV_GPU_UTIL</b> · 24 hours. This GPU is allocated to a pod.</p>
   <div class="chart">
     <svg viewBox="0 0 1600 480" role="img" aria-label="Twenty-four hour chart showing GPU power flat at ninety-five watts while GPU utilization stays flat at zero percent.">
@@ -702,11 +587,11 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
       <line x1="140" y1="400" x2="1520" y2="400" stroke="#131a1d" stroke-width="2"/>
       <line x1="140" y1="50"  x2="140"  y2="400" stroke="#131a1d" stroke-width="2"/>
 
-      <line x1="140" y1="346" x2="1520" y2="346" stroke="#94570a" stroke-width="7" stroke-linecap="round"/>
+      <line x1="140" y1="305" x2="1520" y2="305" stroke="#a65d0a" stroke-width="7" stroke-linecap="round"/>
       <line x1="140" y1="396" x2="1520" y2="396" stroke="#b3402f" stroke-width="5" stroke-dasharray="14 10" stroke-linecap="round"/>
 
-      <circle cx="140" cy="346" r="9" fill="#94570a"/>
-      <text x="168" y="322" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="30" font-weight="700" fill="#94570a">95 W — power drawn, flat, all day</text>
+      <circle cx="140" cy="305" r="9" fill="#a65d0a"/>
+      <text x="168" y="278" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="30" font-weight="700" fill="#a65d0a">95 W — power drawn, flat, all day</text>
       <text x="168" y="438" font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="30" font-weight="700" fill="#b3402f">0 % — utilization, flat, all day</text>
 
       <g font-family="'Be Vietnam Pro', Arial, sans-serif" font-size="21" fill="#5f6b6e" text-anchor="end">
@@ -720,31 +605,15 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
         <text x="830"  y="470">12:00</text>
         <text x="1520" y="470">24:00</text>
       </g>
-      <text x="1508" y="90" font-family="Newsreader, Georgia, serif" font-size="52" fill="#131a1d" text-anchor="end">Allocated. Idle.</text>
+      <text x="1508" y="90" font-family="Newsreader, Georgia, serif" font-size="52" fill="#131a1d" text-anchor="end">2.28 kWh / day</text>
     </svg>
   </div>
   <p class="kq"><b>Burning crude. Refining nothing.</b></p>
-  <p class="foot">Illustrative shape — replace with a live capture. Yours will look worse.</p>
-  <div class="s-notes">
-    <p><b>Slow down. This is the image the room takes home.</b></p>
-    <p>State the three facts flatly, in this order: this GPU is <b>allocated</b> to a pod. Utilization: <b>zero</b>. Power: <b>ninety-five watts, flat, all day</b>.</p>
-    <p class="say">"Burning crude. Refining nothing."</p>
-    <p><b>Then one full second of silence.</b> Do not fill it. Do not advance. The silence is what makes them remember it, and you call back to this image on the PACK slide.</p>
-  </div>
+  <p class="foot">Illustrative example, not measured production data.</p>
+  <div class="s-notes"><p>0:40 · This is an illustrative chart, not a live capture. Allocated, idle, drawing 95 W. That is about 2.28 kWh in one day. Burning crude. Refining nothing. Pause.</p></div>
 </section>
 
-<!-- 14 .................................................................... -->
-<section class="slide on-dark slide--section">
-  <span class="num">02</span>
-  <h2>Shift</h2>
-  <p class="lede">Batch work needs to finish, not to start at 2 PM. Flexibility is stored value.</p>
-  <div class="s-notes">
-    <p>Second move: shift. The premise is one sentence — <b>workloads are not equally urgent</b>, and your scheduler currently treats them as if they were.</p>
-    <p>Everything in this section is stock upstream Kubernetes. Say that early; the room is braced for a vendor pitch.</p>
-  </div>
-</section>
-
-<!-- 15 .................................................................... -->
+<!-- 7 -->
 <section class="slide on-light slide--duo">
   <div class="ref"><span class="ref-n">§ 02</span><span>Shift</span></div>
   <h2>Power caps and time windows</h2>
@@ -755,9 +624,9 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
       <h3>Kueue</h3>
       <p class="eg">quota denominated in watts</p>
       <ul>
-        <li>Jobs request watts like any extended resource</li>
-        <li>Admission never trips the breaker — by construction</li>
-        <li>A cron patch widens the batch envelope at 22:00</li>
+        <li>Jobs declare estimated watts via extended resources</li>
+        <li>Conservative power estimates + safety headroom</li>
+        <li>Adjust batch admission as capacity becomes available</li>
       </ul>
     </div>
     <div class="card">
@@ -771,167 +640,65 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
       </ul>
     </div>
   </div>
-  <p class="kq">Spot spreads of <b>3×</b> in a day are routine. DeepSeek's day-inference, night-training flip was, at its core, a scheduling decision.</p>
-  <div class="s-notes">
-    <p><b>Kueue:</b> denominate quota in <b>watts</b>. Worked example — a 40 kW rack, 25 kW to inference, 15 kW to batch; a CronJob patches batch to 30 kW at 22:00. That is time-of-use admission control in about thirty lines of YAML, and the receipt is on the next slide.</p>
-    <p><b>KEDA:</b> carbon intensity as a scale signal. Microsoft's carbon-aware-keda-operator proved the pattern, but it has not released since 2023 — so build it from the stock Prometheus trigger, which is the next-but-one slide. In Paris, say the local twist: the French grid sits near 20 g all day, so the signal that moves here is <b>price</b>.</p>
-    <p>The arithmetic to hold in your head: 100 GPU-hours ≈ 70 kWh at the GPUs, roughly double at the wall. With a 3× day/night spread, that is one third the cost at night. The full version is three slides away.</p>
-    <p>The DeepSeek line is the credibility anchor — a widely-reported efficiency story that was, underneath, scheduling.</p>
-  </div>
+  <p class="kq"><b>Guardrails:</b> physical protection stays independent; respect workload deadlines and service SLOs.</p>
+  <div class="s-notes"><p>1:05 · Kueue can admit jobs against an estimated power budget, with appropriate extended-resource requests and conservative headroom. It is not a hardware protection system. KEDA can adjust flexible workloads based on a price or carbon signal; respect deadlines and keep serving workloads protected.</p></div>
 </section>
 
-<!-- 16 .................................................................... -->
-<section class="slide on-light slide--code">
-  <div class="ref"><span class="ref-n">§ 02</span><span>Shift</span></div>
-  <h2>Power as quota: 30 lines of YAML</h2>
-  <div class="notes-col">
-    <ul>
-      <li>Jobs request watts like any <b>extended resource</b> — no scheduler plugin, no fork.</li>
-      <li>Admission fits the breaker <b>by construction</b>, not by alerting after the fact.</li>
-      <li>A CronJob patches <b>nominalQuota</b> to 30000 at 22:00 — that is the entire night-window mechanism.</li>
-    </ul>
-    <p class="tagline">time-of-use admission control · stock Kueue · composes with PyTorchJob, JobSet, anything</p>
-  </div>
-  <div class="codewrap">
-<pre><span class="k">apiVersion</span>: kueue.x-k8s.io/v1beta2
-<span class="k">kind</span>: ClusterQueue
-<span class="k">metadata</span>:
-  <span class="k">name</span>: batch-power-capped
-<span class="k">spec</span>:
-  <span class="k">resourceGroups</span>:
-  - <span class="k">coveredResources</span>:
-    - nvidia.com/gpu
-<span class="hl">    - power.acme.io/watts
-</span>    <span class="k">flavors</span>:
-    - <span class="k">name</span>: gpu-nodes
-      <span class="k">resources</span>:
-      - <span class="k">name</span>: nvidia.com/gpu
-        <span class="k">nominalQuota</span>: <span class="s">16</span>
-      - <span class="k">name</span>: power.acme.io/watts
-<span class="hl">        <span class="k">nominalQuota</span>: <span class="s">15000</span>  <span class="c"># daytime envelope</span></span></pre>
-  </div>
-  <div class="s-notes">
-    <p><b>Give them the receipt, but read nothing aloud.</b> Point at three lines only.</p>
-    <p>One: <code>coveredResources</code> includes a watts extended resource alongside the GPU. Two: <code>nominalQuota: 15000</code> — that is the daytime envelope, fifteen kilowatts. Three: jobs request watts exactly the way they request GPUs.</p>
-    <p>Then the mechanism in one sentence: a CronJob patches that number to 30000 at 22:00, and the night window exists.</p>
-    <p class="say">"Stock Kueue. No forks, no custom scheduler. It composes with PyTorchJob, JobSet, whatever you already run."</p>
-    <p>If someone has an old manifest: Kueue v0.20 stopped serving <code>v1beta1</code>. This one is <code>v1beta2</code> and the repo copy is validated against it.</p>
-    <p>Full manifests are in the repo — point at the QR on the closing slide rather than reading YAML at people.</p>
-  </div>
-</section>
-
-<!-- 17 .................................................................... -->
-<section class="slide on-light slide--code">
-  <div class="ref"><span class="ref-n">§ 02</span><span>Shift</span></div>
-  <h2>Carbon is just a signal — so is price: KEDA</h2>
-  <div class="notes-col">
-    <ul>
-      <li><b>min 0 / max 20</b> — scale to zero when the grid is dirty.</li>
-      <li>The query <b>inverts</b> carbon intensity, so cleaner grid means bigger number means more replicas.</li>
-      <li><b>avg_over_time[30m]</b> smooths the signal; <b>cooldownPeriod</b> stops the accordion.</li>
-    </ul>
-    <p class="tagline">grid gCO₂/kWh from Electricity Maps · on France's ~20 g grid, swap in the day-ahead price — same shape</p>
-  </div>
-  <div class="codewrap">
-<pre><span class="k">apiVersion</span>: keda.sh/v1alpha1
-<span class="k">kind</span>: ScaledObject
-<span class="k">metadata</span>:
-  <span class="k">name</span>: backfill-carbon-aware
-<span class="k">spec</span>:
-  <span class="k">scaleTargetRef</span>:
-    <span class="k">name</span>: embedding-backfill
-<span class="hl">  <span class="k">minReplicaCount</span>: <span class="s">0</span>
-  <span class="k">maxReplicaCount</span>: <span class="s">20</span>
-</span>  <span class="k">cooldownPeriod</span>: <span class="s">600</span>
-  <span class="k">triggers</span>:
-  - <span class="k">type</span>: prometheus
-    <span class="k">metadata</span>:
-<span class="hl">      <span class="k">query</span>: 400 - avg_over_time(grid_co2_g_kwh[30m])
-</span>      <span class="k">threshold</span>: <span class="s">"100"</span></pre>
-  </div>
-  <div class="s-notes">
-    <p><b>Second receipt. Same discipline — point, don't read.</b></p>
-    <p>Point at <code>minReplicaCount: 0</code> and <code>max: 20</code> — scale to zero when the grid is dirty. Then the query: it subtracts carbon intensity from a constant, so a cleaner grid produces a bigger number and more replicas. Then <code>avg_over_time[30m]</code> is the smoothing and <code>cooldownPeriod: 600</code> is the anti-flap.</p>
-    <p>Microsoft's <code>carbon-aware-keda-operator</code> is where this pattern came from, but it has not shipped since 2023. The stock Prometheus trigger is all you need.</p>
-    <p class="say">"The same pattern works for a price signal. Swap the metric, keep the shape. Carbon and money point the same direction more often than people expect."</p>
-  </div>
-</section>
-
-<!-- 18 .................................................................... -->
+<!-- 8 -->
 <section class="slide on-light slide--chain">
   <div class="ref"><span class="ref-n">§ 02</span><span>Shift</span></div>
   <h2>The arithmetic of when</h2>
   <div class="chain">
-    <div class="cell frag">
+    <div class="cell">
       <span class="cl">The job, at the GPUs</span>
       <div class="cv">70<span style="font-size:0.4em"> kWh</span></div>
       <p class="cs">100 GPU-hours × 700 W</p>
     </div>
-    <div class="arw frag">→<em>host + cooling</em></div>
-    <div class="cell frag">
+    <div class="arw">→<em>host + cooling</em></div>
+    <div class="cell">
       <span class="cl">The job, at the wall</span>
       <div class="cv">140<span style="font-size:0.4em"> kWh</span></div>
       <p class="cs">× ~2 for host power and cooling</p>
     </div>
-    <div class="arw frag">→<em>run it when it's cheap</em></div>
-    <div class="cell win frag">
+    <div class="arw">→<em>run it when it's cheap</em></div>
+    <div class="cell win">
       <span class="cl">Same job, same tokens</span>
       <div class="cv">⅓</div>
       <p class="cs">the cost, at a 3× day/night spread</p>
     </div>
   </div>
   <p class="kq"><b>Nothing about the job changed. Only when.</b></p>
-  <div class="s-notes">
-    <p><b>Slow down here — this is the slide people repeat to their manager.</b> One click per box.</p>
-    <p>100 GPU-hours at 700 W is 70 kWh at the GPUs. Roughly double that at the wall once you count host power and cooling — call it 140. With a 3× day/night spread, which is common on spot markets, the identical job in the cheap window costs a third. The next slide is where that window actually is, in this city.</p>
-    <p class="say">"Nothing about the job changed. Only when."</p>
-    <p><b>Pause after that line.</b> It is the thesis of the whole SHIFT section compressed into six words.</p>
-  </div>
+  <div class="s-notes"><p>0:45 · 100 GPU-hours at 700 W is 70 kWh at the GPUs. Assume 140 kWh at the wall including host and cooling. If the cheap tariff is one-third of the expensive tariff, the energy charge is one-third. Same job, different time. This is an illustrative scenario.</p></div>
 </section>
 
-<!-- 17b ................................................................... -->
+<!-- 9 -->
 <section class="slide on-light slide--chain">
   <div class="ref"><span class="ref-n">§ 02</span><span>Shift</span></div>
-  <h2>In Paris, the cheap hour is lunchtime</h2>
+  <h2>In Paris, cheap hours can be at lunchtime</h2>
   <div class="chain">
-    <div class="cell frag">
+    <div class="cell">
       <span class="cl">French grid, 2025</span>
       <div class="cv">20<span style="font-size:0.4em"> g</span></div>
       <p class="cs">gCO₂e/kWh · 95% low-carbon · EU average 178</p>
     </div>
-    <div class="arw frag">→<em>carbon is flat</em></div>
-    <div class="cell frag">
+    <div class="arw">→<em>low average carbon</em></div>
+    <div class="cell">
       <span class="cl">Negative-price hours, 2026</span>
       <div class="cv">568</div>
       <p class="cs">by 8 October · 513 in all of 2025</p>
     </div>
-    <div class="arw frag">→<em>price is not</em></div>
-    <div class="cell win frag">
+    <div class="arw">→<em>price is not</em></div>
+    <div class="cell win">
       <span class="cl">1 May 2026, 13:30</span>
       <div class="cv">−499<span style="font-size:0.4em"> €</span></div>
-      <p class="cs">per MWh, day-ahead · the grid paid you to run</p>
+      <p class="cs">per MWh, wholesale day-ahead</p>
     </div>
   </div>
-  <p class="kq"><b>Don't hard-code 22:00. Read the signal.</b> Here it's solar, not night.</p>
-  <div class="s-notes">
-    <p><b>~60 seconds. This is the Paris slide, not in the Hanoi cut.</b> One click per box.</p>
-    <p>France ran at about twenty grams per kilowatt-hour in 2025 — RTE's own number, ninety-five percent low-carbon. A carbon-aware scaler here has almost nothing to react to. The price, though, swings hard: 568 negative-price hours by early October, already past all of 2025, and on the first of May at half past one in the afternoon the day-ahead price hit minus 499 euros a megawatt-hour.</p>
-    <p class="say">"Your night window is a solar window here. Don't hard-code 22:00 — read the signal."</p>
-    <p>Be precise if asked: these are wholesale day-ahead prices; what you actually pay depends on your contract. The point is that the signal exists and it is not shaped like a clock.</p>
-  </div>
+  <p class="kq"><b>Don't hard-code 22:00. Read the signal.</b> Follow the applicable tariff, not the clock.</p>
+  <div class="s-notes"><p>0:55 · France's 2025 grid was low-carbon on average. In the deck's historical wholesale example, price went deeply negative at lunchtime. Your own tariff can be quite different; monitor the signal and shift only flexible workloads. Don't hard-code 22:00.</p></div>
 </section>
 
-<!-- 19 .................................................................... -->
-<section class="slide on-dark slide--section">
-  <span class="num">03</span>
-  <h2>Pack</h2>
-  <p class="lede">Every point of tokens per watt is capacity you sell without touching the power feed.</p>
-  <div class="s-notes">
-    <p>Third move: pack. <b>This is where the capacity actually is</b>, and where a provider in this room makes money in weeks rather than the twelve to eighteen months a feed upgrade takes.</p>
-  </div>
-</section>
-
-<!-- 20 .................................................................... -->
+<!-- 10 -->
 <section class="slide on-light slide--levers">
   <div class="ref"><span class="ref-n">§ 03</span><span>Pack</span></div>
   <div class="top">
@@ -945,86 +712,16 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
     </div>
   </div>
   <div class="levers">
-    <div class="lever frag"><b>Kill the zero-percent club</b><span>Allocated, idle GPUs — free capacity, zero risk. This is the flatline from the Measure section.</span></div>
-    <div class="lever frag"><b>Fractional GPUs (MIG + DRA)</b><span>Seven small services on one GPU, not seven GPUs at 10%. Kepler attributes power per MIG slice.</span></div>
-    <div class="lever frag"><b>Bin-pack, don't spread</b><span>MostAllocated scoring — so empty nodes go <em>truly</em> empty.</span></div>
-    <div class="lever frag"><b>Turn empty nodes off</b><span>Karpenter consolidation — an idle node is 300 W of nothing.</span></div>
+    <div class="lever"><b>Kill the zero-percent club</b><span>Allocated, idle GPUs — reclaim capacity after checking ownership. This is the flatline from the Measure section.</span></div>
+    <div class="lever"><b>Fractional GPUs (MIG + DRA)</b><span>Consolidate compatible services on supported GPUs. Kepler attributes power per MIG slice.</span></div>
+    <div class="lever"><b>Bin-pack, don't spread</b><span>MostAllocated scoring — so empty nodes go <em>truly</em> empty.</span></div>
+    <div class="lever"><b>Turn empty nodes off</b><span>Karpenter consolidation — an idle node is 300 W of nothing.</span></div>
   </div>
-  <p class="kq">Two GPUs at 40% draw more total power than one at 80% doing the same work. <b>You pay full price — in dollars and in watts — for part-time refining.</b></p>
-  <div class="s-notes">
-    <p>Industry numbers from multiple vendors put real GPU utilization between 10 and 40 percent. Not a strawman — that is the reported middle of the market.</p>
-    <p>The physical fact underneath: two GPUs at 40% draw more total watts than one at 80% for the same work, because of the idle floor. So packing is not hygiene, it is capacity.</p>
-    <p><b>Callback:</b> when you reveal the first lever, point back at the flatline. "That GPU. That is lever one, and it costs you nothing."</p>
-    <p><b>For the providers in the room:</b> tokens/watt gains are sellable capacity in weeks. A feed upgrade is twelve to eighteen months and a conversation with a utility. Say that explicitly — it is the commercial close of the technical half.</p>
-  </div>
+  <p class="kq">Two lightly loaded GPUs can draw more than one consolidated GPU for equivalent work. <b>You pay full price — in dollars and in watts — for part-time refining.</b></p>
+  <div class="s-notes"><p>1:05 · Start with allocated idle devices, then evaluate MIG and DRA, bin-packing and consolidation. Verify latency and throughput before moving workloads. The real target is useful work per joule and meeting your SLOs, not raw utilization alone.</p></div>
 </section>
 
-<!-- 21 .................................................................... -->
-<section class="slide on-light slide--trio">
-  <div class="ref"><span class="ref-n">§ 03</span><span>Failure modes</span></div>
-  <h2>How this bites you</h2>
-  <p class="lede">Three ways power-aware scheduling goes wrong. Learn them here, not in production.</p>
-  <div class="trio">
-    <div class="card">
-      <h3>Thermal throttling</h3>
-      <p>Packing concentrates heat. A throttled GPU pays full power for reduced throughput — the exact anti-goal.</p>
-      <p class="fix">watch DCGM temp + throttle reasons · hot chassis positions are placement signals</p>
-    </div>
-    <div class="card">
-      <h3>Queue starvation</h3>
-      <p>Tight envelopes plus long queues starve low-priority jobs forever, and nobody notices until someone complains.</p>
-      <p class="fix">Kueue priorities · alert on pending-workload age</p>
-    </div>
-    <div class="card">
-      <h3>Oscillation</h3>
-      <p>Noisy carbon and price signals make the cluster breathe like an accordion, and you pay for every cold start.</p>
-      <p class="fix">smooth over 30 min · cooldowns · hysteresis (up &lt;250, down &gt;350)</p>
-    </div>
-  </div>
-  <p class="kq"><b>These three are your practitioner credibility.</b> A talk that only lists wins is a vendor talk.</p>
-  <div class="s-notes">
-    <p><b>One minute, three modes.</b> This slide is why they trust the previous fifteen.</p>
-    <p><b>Throttling</b> is the anti-goal made concrete: full power, less throughput. It is the one failure that makes your tokens/watt number worse while looking like success on a utilization dashboard.</p>
-    <p><b>Starvation</b> is a capacity conversation backed by data — when low-priority work never lands, that is your evidence for more capacity, not a reason to abandon the envelope.</p>
-    <p><b>Oscillation</b>: smooth, cooldown, hysteresis. Give the actual asymmetric thresholds — it signals you have run this.</p>
-  </div>
-</section>
-
-<!-- 22 .................................................................... -->
-<section class="slide on-light slide--duo">
-  <div class="ref"><span class="ref-n">§ 03</span><span>Contribute</span></div>
-  <h2>This needs you — specifically you</h2>
-  <p class="lede">Two doors, both open today, both wanting exactly the people in this room.</p>
-  <div class="duo">
-    <div class="card dark">
-      <span class="lbl">Kepler needs GPU testers</span>
-      <h3>That is this room</h3>
-      <ul>
-        <li>GPU power monitoring is still behind an experimental flag</li>
-        <li>Maintainers are asking for end users running real AI/ML workloads to validate it</li>
-        <li>Also wanted: MIG-slice validation · accuracy checks against IPMI and Redfish</li>
-      </ul>
-    </div>
-    <div class="card">
-      <span class="lbl">Env Sustainability TCG</span>
-      <h3>Come say hi, I'll walk you in</h3>
-      <p class="eg">ocgroups.dev/cncf/group/env · #tcg-environmental-sustainability</p>
-      <ul>
-        <li>CNCF's sustainability group, rebooted as a Technical Community Group</li>
-        <li>Open to everyone, twice a month, EMEA/APAC-friendly slot</li>
-        <li>I served as its tech lead</li>
-      </ul>
-    </div>
-  </div>
-  <p class="kq">Cloud Native Sustainability Month, the group's global event series, ran in October. <b>Your talk could be in the 2027 edition.</b></p>
-  <div class="s-notes">
-    <p><b>~30 seconds, and make it personal.</b> The Kepler team explicitly asked for AI/ML end users to test the experimental GPU power monitoring flag. Land it: "that is this room."</p>
-    <p>Then the community door. The Environmental Sustainability group, formerly a TAG, rebooted as a TCG on Open Community Groups, meets twice a month with a slot that works from Paris — say that, because the usual objection is timezone.</p>
-    <p><b>Say that you were its tech lead.</b> It is credibility and an invitation in the same sentence, and it is the difference between a link on a slide and someone actually showing up.</p>
-  </div>
-</section>
-
-<!-- 23 .................................................................... -->
+<!-- 11 -->
 <section class="slide on-light slide--timeline">
   <div class="ref"><span class="ref-n">§ 04</span><span>The plan</span></div>
   <h2>Monday morning</h2>
@@ -1038,28 +735,24 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
     <li>
       <span class="date">Week 2</span>
       <b>Reclaim the idle GPUs</b>
-      <p>Free capacity, zero risk, and the fastest number you will ever report upward.</p>
+      <p>Verify ownership and demand before reclaiming idle devices.</p>
     </li>
     <li>
       <span class="date">Week 3</span>
       <b>Cap batch in watts</b>
-      <p>A power-denominated Kueue quota plus a night window via a CronJob patch.</p>
+      <p>Model a safe power quota; reserve physical headroom.</p>
     </li>
     <li>
       <span class="date">Week 4</span>
-      <b>Wire a carbon signal into KEDA</b>
-      <p>Smooth it over 30 minutes. Add cooldowns. Add hysteresis. Then leave it alone.</p>
+      <b>Wire a price or carbon signal into KEDA</b>
+      <p>Smooth it over 30 minutes. Add cooldowns, hysteresis and queue-age alerts.</p>
     </li>
   </ul>
-  <div class="s-notes">
-    <p><b>The close starts here.</b> Read the four weeks quickly — the value is that it is short, ordered, and obviously doable.</p>
-    <p>Emphasise week 1: <b>change nothing</b>. The most common failure is a team that deploys Kepler and immediately starts capping things, then cannot tell which change did what.</p>
-    <p class="say">"Token prices keep halving. The power feed will not grow. Between those two curves sits your scheduler — blind today, teachable this week."</p>
-  </div>
+  <div class="s-notes"><p>0:50 · Week one: measure before changing anything. Week two: reclaim verified idle capacity. Week three: model a conservative batch power cap. Week four: connect a smoothed price or carbon signal, with hysteresis and queue-age guardrails.</p></div>
 </section>
 
-<!-- 24 .................................................................... -->
-<section class="slide on-dark slide--cta">
+<!-- 12 -->
+<section class="slide on-light slide--cta">
   <div>
     <h2>Tokens are the product.<br>Watts are the crude.<br><em>Go tune your refinery.</em></h2>
     <p class="ask">Manifests, dashboards and the full Kueue and KEDA examples are in the repo. Take them, break them, send a PR.</p>
@@ -1075,15 +768,10 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
     <span class="who">Alessandro Vozza</span>
     <span class="role">Lovelace Engineering<br>Golden Kubestronaut<br>Amsterdam · @ams0</span>
   </div>
-  <div class="s-notes">
-    <p><b>Land the triple, pause, then thank them in French.</b> Say it once, cleanly.</p>
-    <p class="say">"Tokens are the product. Watts are the crude. Go tune your refinery."</p>
-    <p><b>Before you present: replace the repo link with a real QR code.</b> Nobody types a URL off a slide in a conference hall.</p>
-    <p>Leave this slide up for the whole Q&amp;A. It is the only slide anyone photographs.</p>
-  </div>
+  <div class="s-notes"><p>0:30 · Tokens are the product. Watts are the crude. Go tune your refinery. Pause. Merci beaucoup. Leave the links on screen.</p></div>
 </section>
 
-<!-- 25 .................................................................... -->
+<!-- 13 -->
 <section class="slide on-light slide--srcs">
   <div class="ref"><span class="ref-n">§ 04</span><span>Backup — sources</span></div>
   <h2>Sources and further reading</h2>
@@ -1101,10 +789,7 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
     <li><b>NVIDIA GTC 2026 keynote</b>AI factories: raw material in is data and electricity, product out is tokens.</li>
     <li><b>NVIDIA DCGM exporter</b>DCGM_FI_DEV_POWER_USAGE, DCGM_FI_DEV_GPU_UTIL, throttle reason fields.</li>
   </ul>
-  <div class="s-notes">
-    <p><b>Backup slide. Do not present it.</b> It exists so that when someone asks "where's the minus 499 from" you press End and point.</p>
-    <p>Every number spoken in this talk is on this slide or is explicitly flagged as illustrative. Keep it that way as you edit — if you add a figure, add its source here in the same commit.</p>
-  </div>
+  <div class="s-notes"><p>Backup only · Sources retained from the original deck. These are historical figures and referenced release details; confirm if updating them for a future event.</p></div>
 </section>
 
 </main>
@@ -1171,7 +856,7 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
     nslide.textContent = 'slide ' + (idx + 1) + ' of ' + total;
     step = atEnd ? frags(idx).length : 0;
     applyStep();
-    try { sessionStorage.setItem('wm-slide', idx); } catch (e) {}
+    try { sessionStorage.setItem('wm-paris-lightning-slide', idx); } catch (e) {}
   }
 
   /* Forward: reveal the next item, or move on once they are all out.
@@ -1190,7 +875,7 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
     if (!running) return;
     var s = Math.floor((Date.now() - start) / 1000);
     var m = Math.floor(s / 60);
-    clock.textContent = 'elapsed ' + m + ':' + String(s % 60).padStart(2, '0') + (m >= 22 ? '  ·  into Q&A' : '  ·  target 22:00');
+    clock.textContent = 'elapsed ' + m + ':' + String(s % 60).padStart(2, '0') + (s >= 600 ? '  ·  time is up' : '  ·  target 10:00');
   }
   setInterval(tick, 1000);
 
@@ -1241,7 +926,7 @@ html, body { height: 100%; overflow: hidden; background: var(--ink); font-family
   window.addEventListener('resize', rescale);
   rescale();
   var saved = 0;
-  try { saved = parseInt(sessionStorage.getItem('wm-slide') || '0', 10) || 0; } catch (e) {}
+  try { saved = parseInt(sessionStorage.getItem('wm-paris-lightning-slide') || '0', 10) || 0; } catch (e) {}
   show(saved >= 0 && saved < total ? saved : 0);
   booted = true;
 })();
