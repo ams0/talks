@@ -28,7 +28,7 @@ The complete per-slide notes are embedded in index.html. On slide 2, spend 75 se
 - If available, substitute a genuine DCGM plot for the explicitly illustrative idle GPU telemetry.
 - Check your Kepler version and hardware support. The GPU attribution flag and metric names are carried over from the original deck.
 - The quota example is conceptual, not an electrical safety mechanism. Validate advertised resources and workload requests; reserve physical headroom and handle already-admitted jobs before shifting quota.
-- Rehearse once with the timer. The visual assets and typography are local/inline, with no external font or JS dependency.
+- Rehearse once with the timer. The deck has no external font or JS dependency. The Le Monde opening photograph is remotely hosted; check it loads, confirm reuse rights, and verify the offline fallback.
 
 ## Editorial changes
 
