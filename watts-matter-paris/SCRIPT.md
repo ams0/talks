@@ -2,7 +2,7 @@
 
 Cloud Native AI Summit · Paris 2026 · 10-minute slot
 
-11 speaking slides + 1 backup sources slide. Planned delivery 10:05; the timer retains the nominal 10-minute slot and shows overtime. Press T to start the timer, N for notes, F for fullscreen, P for print. Arrow keys move between slides; End opens backup sources.
+11 speaking slides + 2 untimed slides (sources and About me). Planned delivery 10:05; the timer retains the nominal 10-minute slot and shows overtime. Press T to start the timer, N for notes, F for fullscreen, P for print. Arrow keys move between slides; End opens the final About me slide; press Left for backup sources.
 
 | Slide | Target | Cumulative |
 |---|---:|---:|
@@ -20,7 +20,7 @@ Cloud Native AI Summit · Paris 2026 · 10-minute slot
 
 ## Delivery
 
-The complete per-slide notes are embedded in index.html. On slide 2, spend 75 seconds establishing J (energy), W (J/s, power), Wh/kWh (energy), and the GPU example: 700 W × 1 h = 700 Wh = 0.7 kWh = 2.52 MJ. Then bridge to the scheduler: capacity is constrained by power, energy charges depend on accumulated energy. Tokens/s divided by W gives tokens/J. Compare like-for-like output quality and measurement boundaries. If necessary, save time elsewhere rather than rushing the units. Keep the two questions on the opening slide, the one-second silence after the idle GPU, and the final three-line refinery metaphor. If short on time, compress the guardrails into one sentence and combine the action slide with the close.
+The complete per-slide notes are embedded in index.html. The final About me slide is untimed; use it for networking or after Q&A, not as part of the closing argument. On slide 2, spend 75 seconds establishing J (energy), W (J/s, power), Wh/kWh (energy), and the GPU example: 700 W × 1 h = 700 Wh = 0.7 kWh = 2.52 MJ. Then bridge to the scheduler: capacity is constrained by power, energy charges depend on accumulated energy. Tokens/s divided by W gives tokens/J. Compare like-for-like output quality and measurement boundaries. If necessary, save time elsewhere rather than rushing the units. Keep the two questions on the opening slide, the one-second silence after the idle GPU, and the final three-line refinery metaphor. If short on time, compress the guardrails into one sentence and combine the action slide with the close.
 
 ## Before presenting
 
