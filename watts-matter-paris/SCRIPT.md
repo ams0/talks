@@ -2,24 +2,25 @@
 
 Cloud Native AI Summit · Paris 2026 · 10-minute slot
 
-10 speaking slides + 1 backup sources slide. Planned delivery 8:50, with 1:10 buffer. Press T to start the timer, N for notes, F for fullscreen, P for print. Arrow keys move between slides; End opens backup sources.
+11 speaking slides + 1 backup sources slide. Planned delivery 10:05; the timer retains the nominal 10-minute slot and shows overtime. Press T to start the timer, N for notes, F for fullscreen, P for print. Arrow keys move between slides; End opens backup sources.
 
 | Slide | Target | Cumulative |
 |---|---:|---:|
 | 1. Watts Matter | 0:45 | 0:45 |
-| 2. Your scheduler doesn't see the breaker | 0:55 | 1:40 |
-| 3. Measure with Kepler | 1:00 | 2:40 |
-| 4. Burning crude, refining nothing | 0:55 | 3:35 |
-| 5. Shift with a power budget | 1:05 | 4:40 |
-| 6. Paris: cheap power at lunchtime | 1:00 | 5:40 |
-| 7. Pack workloads | 1:10 | 6:50 |
-| 8. Production guardrails | 0:50 | 7:40 |
-| 9. Three moves | 0:45 | 8:25 |
-| 10. Close | 0:25 | 8:50 |
+| 2. Power is a rate. Energy adds up. | 1:15 | 2:00 |
+| 3. Your scheduler doesn't see the breaker | 0:55 | 2:55 |
+| 4. Measure with Kepler | 1:00 | 3:55 |
+| 5. Burning crude, refining nothing | 0:55 | 4:50 |
+| 6. Shift with a power budget | 1:05 | 5:55 |
+| 7. Paris: cheap power at lunchtime | 1:00 | 6:55 |
+| 8. Pack workloads | 1:10 | 8:05 |
+| 9. Production guardrails | 0:50 | 8:55 |
+| 10. Three moves | 0:45 | 9:40 |
+| 11. Close | 0:25 | 10:05 |
 
 ## Delivery
 
-The complete per-slide notes are embedded in index.html. Keep the two questions on the opening slide, the one-second silence after the idle GPU, and the final three-line refinery metaphor. If short on time, compress the guardrails into one sentence and combine the action slide with the close.
+The complete per-slide notes are embedded in index.html. On slide 2, spend 75 seconds establishing J (energy), W (J/s, power), Wh/kWh (energy), and the GPU example: 700 W × 1 h = 700 Wh = 0.7 kWh = 2.52 MJ. Then bridge to the scheduler: capacity is constrained by power, energy charges depend on accumulated energy. Tokens/s divided by W gives tokens/J. Compare like-for-like output quality and measurement boundaries. If necessary, save time elsewhere rather than rushing the units. Keep the two questions on the opening slide, the one-second silence after the idle GPU, and the final three-line refinery metaphor. If short on time, compress the guardrails into one sentence and combine the action slide with the close.
 
 ## Before presenting
 
@@ -31,4 +32,4 @@ The complete per-slide notes are embedded in index.html. Keep the two questions 
 
 ## Editorial changes
 
-Cut the standalone watt/token definitions, detailed margin trends, section dividers, additional dashboard, full Kueue/KEDA YAML, standalone contribution slide and the full four-week roadmap. Keep the original manifests and full 25-minute version in GitHub; the revised deck is a drop-in replacement for index.html only if you choose to replace it.
+Restored a concise visual energy-units primer after the opening. Cut the standalone token definition, detailed margin trends, section dividers, additional dashboard, full Kueue/KEDA YAML, standalone contribution slide and the full four-week roadmap. Keep the original manifests and full 25-minute version in GitHub; the revised deck is a drop-in replacement for index.html only if you choose to replace it.
