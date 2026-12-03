@@ -2,7 +2,7 @@
 
 Cloud Native AI Summit · Paris 2026 · extended lightning edition
 
-13 speaking slides + 3 untimed slides (VOLT Datacenters, About me and sources). Planned delivery 11:50, excluding untimed profiles; the timer counts down to the plan, not a strict ten-minute cutoff. Press T to start the timer, N for notes, F for fullscreen, P for print. Arrow keys move between slides; End opens the backup sources; press Left for the closing slide. VOLT Datacenters and About me come immediately before the closing slide, in that order.
+15 speaking slides + 3 untimed slides (VOLT Datacenters, About me and sources). Planned delivery 13:45, excluding untimed profiles; the timer counts down to the plan, not a strict ten-minute cutoff. Press T to start the timer, N for notes, F for fullscreen, P for print. Arrow keys move between slides; End opens the backup sources; press Left for the closing slide. VOLT Datacenters and About me come immediately before the closing slide, in that order.
 
 | Slide | Target | Cumulative |
 |---|---:|---:|
@@ -10,21 +10,23 @@ Cloud Native AI Summit · Paris 2026 · extended lightning edition
 | 2. Where do watts fit? — AI infrastructure stack | 0:45 | 1:30 |
 | 3. Power is a rate. Energy adds up. | 1:15 | 2:45 |
 | 4. Your scheduler doesn't see the breaker | 0:55 | 3:40 |
-| 5. Measure with Kepler | 1:00 | 4:40 |
-| 6. Burning crude, refining nothing | 0:55 | 5:35 |
-| 7. Shift with a power budget | 1:05 | 6:40 |
-| 8. Paris: cheap power at lunchtime | 1:00 | 7:40 |
-| 9. Pack workloads | 1:10 | 8:50 |
-| 10. Production guardrails | 0:50 | 9:40 |
-| 11. Recap — energy policy control loop | 1:00 | 10:40 |
-| 12. Three moves | 0:45 | 11:25 |
-| 13. VOLT Datacenters (untimed) | — | 11:25 |
-| 14. About me (untimed) | — | 11:25 |
-| 15. Close | 0:25 | 11:50 |
+| 5. Jevons' paradox — token economics | 1:00 | 4:40 |
+| 6. Measure with Kepler | 1:00 | 5:40 |
+| 7. Burning crude, refining nothing | 0:55 | 6:35 |
+| 8. Shift with a power budget | 1:05 | 7:40 |
+| 9. Paris: cheap power at lunchtime | 1:00 | 8:40 |
+| 10. Pack workloads | 1:10 | 9:50 |
+| 11. Production guardrails | 0:50 | 10:40 |
+| 12. Recap — energy policy control loop | 1:00 | 11:40 |
+| 13. Three moves | 0:45 | 12:25 |
+| 14. Carbon accounting — AI vs train | 0:55 | 13:20 |
+| 15. VOLT Datacenters (untimed) | — | 13:20 |
+| 16. About me (untimed) | — | 13:20 |
+| 17. Close | 0:25 | 13:45 |
 
 ## Delivery
 
-The complete per-slide notes are embedded in index.html. The VOLT Datacenters slide is untimed, uses the company profile from Beyond the Clouds (September 2026), and precedes About me and the closing slide. Treat the company capacity figures as initial or planned capacity; confirm current project status before presenting. The About me slide is also untimed and immediately precedes the closing slide. Briefly introduce your background if time allows, then close with the refinery metaphor. On slide 2, position energy-aware orchestration between the cloud-native and physical infrastructure layers: measure, shift, pack. On slide 3, spend 75 seconds establishing J (energy), W (J/s, power), Wh/kWh (energy), and the GPU example: 700 W × 1 h = 700 Wh = 0.7 kWh = 2.52 MJ. Then bridge to the scheduler: capacity is constrained by power, energy charges depend on accumulated energy. Tokens/s divided by W gives tokens/J. Compare like-for-like output quality and measurement boundaries. If necessary, save time elsewhere rather than rushing the units. On slide 11, recap the proposed energy policy control loop: telemetry, energy market and facility constraints feed a custom controller that coordinates Kueue admission, KEDA scaling and placement. The feedback loop compares results against SLOs and measured power. Explain that this is a proposed integration, not an existing all-in-one controller, and independent physical safety enforcement remains necessary. Keep the two questions on the opening slide, the one-second silence after the idle GPU, and the final three-line refinery metaphor. If short on time, compress the guardrails into one sentence and combine the action slide with the close.
+The complete per-slide notes are embedded in index.html. The VOLT Datacenters slide is untimed, uses the company profile from Beyond the Clouds (September 2026), and precedes About me and the closing slide. Treat the company capacity figures as initial or planned capacity; confirm current project status before presenting. The About me slide is also untimed and immediately precedes the closing slide. Briefly introduce your background if time allows, then close with the refinery metaphor. On slide 2, position energy-aware orchestration between the cloud-native and physical infrastructure layers: measure, shift, pack. On slide 3, spend 75 seconds establishing J (energy), W (J/s, power), Wh/kWh (energy), and the GPU example: 700 W × 1 h = 700 Wh = 0.7 kWh = 2.52 MJ. Then bridge to the scheduler: capacity is constrained by power, energy charges depend on accumulated energy. Tokens/s divided by W gives tokens/J. Compare like-for-like output quality and measurement boundaries. If necessary, save time elsewhere rather than rushing the units. On slide 5, use the rhetorical commercial question from Hanoi: how can I make money if my commodity gets cheaper? Illustrate Jevons’ paradox with half the energy per token and three times the demand, yielding 50% more total energy. Efficiency can induce greater demand; it is not inevitable. Argue for optimization and tuning, while measuring absolute energy and carbon. On slide 12, recap the proposed energy policy control loop: telemetry, energy market and facility constraints feed a custom controller that coordinates Kueue admission, KEDA scaling and placement. The feedback loop compares results against SLOs and measured power. Explain that this is a proposed integration, not an existing all-in-one controller, and independent physical safety enforcement remains necessary. On slide 14, compare AI-assisted preparation with the one-way Amsterdam–Paris train journey. The final HTML and script contain approximately 16–21k text/code tokens by a rough character-based estimate (3–4 characters/token, excluding embedded logo and QR assets); this is not the total AI session usage. The 100k output-token-equivalent scenario is illustrative, not measured: 1–4 J/token gives 27.8–111.1 Wh; at an assumed 400 gCO₂e/kWh, this is 11.1–44.4 g CO₂e. Eurostar/EcoRes (2024) reports 3.0 kg CO₂ per passenger per journey. The ratio is 0.37–1.48%, with different accounting boundaries. Benchmark examples: [Joule 2026](https://doi.org/10.1016/j.joule.2026.102430), 0.11 Wh/389 output tokens and 9.30 Wh/8,968 output tokens, roughly 1.0 and 3.7 J/token respectively, not ChatGPT measurements. Train source: [Eurostar sustainability](https://www.eurostar.com/be-en/sustainability). Actual session token usage, serving hardware and grid are unknown; exclusions include training, embodied emissions and unmodeled overhead. Replace scenario inputs with real provider telemetry if available. Keep the two questions on the opening slide, the one-second silence after the idle GPU, and the final three-line refinery metaphor. If short on time, compress the guardrails into one sentence and combine the action slide with the close.
 
 ## Before presenting
 
