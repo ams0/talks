@@ -29,7 +29,7 @@ The complete per-slide notes are embedded in index.html. The VOLT Datacenters sl
 - Verify the original deck's French electricity-price example and NVIDIA rack figure against the cited source. The price example refers to wholesale day-ahead, not a customer tariff.
 - If available, substitute a genuine DCGM plot for the explicitly illustrative idle GPU telemetry.
 - Check your Kepler version and hardware support. The GPU attribution flag and metric names are carried over from the original deck.
-- The quota example is conceptual, not an electrical safety mechanism. Validate advertised resources and workload requests; reserve physical headroom and handle already-admitted jobs before shifting quota.
+- The quota example is conceptual, not an electrical safety mechanism. `power.acme.io/watts` is an illustrative custom Kubernetes extended resource that we define ourselves; neither Kubernetes, Kepler nor Kueue supplies it automatically. Implement a controller or device plugin to advertise modeled node capacity and have workloads request integer units (e.g. 700). Kueue accounts for requests against ClusterQueue quota; it does not measure watts or enforce electrical limits. Kepler/DCGM/PDU telemetry can inform a custom controller that updates the admission budget. Reserve physical headroom, coordinate shared rack limits and handle already-admitted jobs before shifting quota.
 - Rehearse once with the timer. The deck has no external font or JS dependency. The Le Monde opening photograph is remotely hosted; check it loads, confirm reuse rights, and verify the offline fallback.
 
 ## Editorial changes
